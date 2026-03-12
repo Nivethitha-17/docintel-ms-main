@@ -1,0 +1,25 @@
+# Ignore Python virtual environment folders
+.venv/
+env
+venv/
+
+# Ignore Git directory
+.git/
+.gitignore
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE and editor-specific folders
+.vscode/
+.idea/
+
+# Ignore local environment file (this will be mounted as a volume)
+.env
+
+# Ignore Dockerfile itself
+Dockerfile
+Dockerfile.dev

@@ -1,0 +1,18 @@
+uvicorn
+fastapi
+aiohttp
+pydantic-settings
+pdfplumber
+azure-ai-documentintelligence==1.0.0
+python-multipart
+gunicorn
+openai # temporarily added
+ocrmypdf # temporarily added
+langid # temporarily added
+nltk # temporarily added
+PyPDF2 # temporarily added
+wordfreq # temporarily added
+PyYAML
+anyio
+azure-storage-blob
+azure-identity

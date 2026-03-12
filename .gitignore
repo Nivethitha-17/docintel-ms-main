@@ -1,0 +1,4 @@
+Dockerfile.dev
+.env
+venv
+*.pyc
